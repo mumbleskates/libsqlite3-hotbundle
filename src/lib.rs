@@ -1,3 +1,11 @@
+#![cfg_attr(not(test), no_std)]
+
+/// This macro does nothing. It can be invoked to suppress "unused dependency" warnings.
+#[macro_export]
+macro_rules! use_library {
+    () => {};
+}
+
 #[cfg(test)]
 mod test {
     #[test]
