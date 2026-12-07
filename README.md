@@ -12,7 +12,7 @@ sqlite3 library that `libsqlite3-sys` would have bundled.
 
 ```toml
 libsqlite3-hotbundle = "1.540100"
-rusqlite = "0.41"
+rusqlite = "0.43"
 ```
 
 ## Versioning
